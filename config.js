@@ -16,7 +16,7 @@ self.KUJI_CONFIG = {
     { grade: "C", count: 5,  name: "C상 경품 이름", image: "images/c.svg", level: 3, color: "#d98a52" },
     { grade: "D", count: 10, name: "D상 경품 이름", image: "images/d.svg", level: 2, color: "#5fb3a1" },
     { grade: "E", count: 15, name: "E상 경품 이름", image: "images/e.svg", level: 1, color: "#7fa3d9" },
-    { grade: "F", count: 15, name: "F상 경품 이름", image: "images/f.svg", level: 1, color: "#c08fc4" },
+    { grade: "F", count: 15, name: "F상 경품 이름", image: "images/front", level: 1, color: "#c08fc4" },
   ],
 
   // 마지막 한 장을 뽑은 사람에게 추가로 주는 상
