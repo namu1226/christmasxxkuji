@@ -11,7 +11,7 @@ self.KUJI_CONFIG = {
   title: "연말 쿠지",
 
   prizes: [
-    { grade: "A", count: 1,  name: "A상 경품 이름", image: "images/a.svg", level: 5, color: "#f2b632" },
+    { grade: "A", count: 1,  name: "A상 경품 이름", image: "images/front.png", level: 5, color: "#f2b632" },
     { grade: "B", count: 2,  name: "B상 경품 이름", image: "images/b.svg", level: 4, color: "#b9c4d0" },
     { grade: "C", count: 5,  name: "C상 경품 이름", image: "images/c.svg", level: 3, color: "#d98a52" },
     { grade: "D", count: 10, name: "D상 경품 이름", image: "images/d.svg", level: 2, color: "#5fb3a1" },
