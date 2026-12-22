@@ -8,7 +8,7 @@
 //  ※ 등급이나 장수를 바꾸면 진행 중이던 판은 새로 섞입니다.
 // ─────────────────────────────────────────────
 self.KUJI_CONFIG = {
-  title: "연말 쿠지",
+  title: "💚🧡크리스마스💚🧡",
 
   prizes: [
     { grade: "A", count: 1,  name: "아로마테라피", image: "images/front", level: 5, color: "#f2b632" },
