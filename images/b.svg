@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+<rect x="70" y="220" width="460" height="310" rx="18" fill="#b9c4d0"/>
+<rect x="45" y="160" width="510" height="96" rx="16" fill="#b9c4d0"/>
+<rect x="45" y="236" width="510" height="20" fill="#000" opacity=".14"/>
+<rect x="268" y="160" width="64" height="370" fill="#fbf1dc"/>
+<path d="M300 160C240 40 110 50 130 115 145 160 240 165 300 160ZM300 160C360 40 490 50 470 115 455 160 360 165 300 160Z" fill="none" stroke="#fbf1dc" stroke-width="26" stroke-linejoin="round"/>
+<rect x="120" y="310" width="360" height="160" rx="14" fill="#fbf1dc"/>
+<text x="300" y="404" font-family="Apple SD Gothic Neo,Malgun Gothic,sans-serif" font-size="92" font-weight="800" text-anchor="middle" fill="#2b2420">B상</text>
+<text x="300" y="448" font-family="Apple SD Gothic Neo,Malgun Gothic,sans-serif" font-size="28" text-anchor="middle" fill="#6d6058">임시 이미지</text>
+</svg>
