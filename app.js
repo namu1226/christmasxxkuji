@@ -44,7 +44,7 @@ save();
 
 /* ── 격자판 ── */
 
-const coverHTML = (i) => `<span class="mark">복</span><span class="no">${i + 1}</span>`;
+const coverHTML = (i) => `<span class="mark">🎄</span><span class="no">${i + 1}</span>`;
 const insideHTML = (grade) => `<span class="grade">${grade}<small>상</small></span>`;
 
 function renderBoard(justOpened = -1) {
