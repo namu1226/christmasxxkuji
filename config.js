@@ -21,7 +21,7 @@ self.KUJI_CONFIG = {
     { grade: "결백", count: 1, name: "아이깨끗해", image: "images/결백상.png", level: 2, color: "#5fb3a1" },
     { grade: "섬섬", count: 1, name: "핸드크림", image: "images/섬섬상.png", level: 2, color: "#5fb3a1" },
     { grade: "지압", count: 1, name: "경혈맵양말", image: "images/지압상.png", level: 1, color: "#7fa3d9" },
-    { grade: "팩폭", count: 2, name: "마스크팩", image: "images/팩폭상.png", level: 1, color: "#7fa3d9" },
+    { grade: "팩폭", count: 4, name: "마스크팩", image: "images/팩폭상.png", level: 1, color: "#7fa3d9" },
     { grade: "뽀송", count: 2, name: "핸드타올", image: "images/뽀송상.png", level: 1, color: "#c08fc4" },
     { grade: "발", count: 1, name: "양말", image: "images/발상.png", level: 1, color: "#c08fc4" },
     { grade: "건축", count: 2, name: "블럭", image: "images/건축상.png", level: 1, color: "#c08fc4" },
